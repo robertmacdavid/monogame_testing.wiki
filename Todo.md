@@ -1,0 +1,29 @@
+# Todo
+- [ ] Camera
+  - [ ] Deadzone
+  - [ ] Level bounds
+  - [ ] Cinematic camera stuff
+    - [ ] Follow sprite
+    - [ ] Pan
+- [ ] Levels
+  - [ ] Tile maps
+  - [ ] Tile objects
+  - [ ] Entity management/spawns
+  - [ ] File format
+  - [ ] Level editor
+- [ ] Collision
+  - [ ] Entity - Tilemap
+  - [ ] Entity - Entity
+- [ ] Pathfinding
+- [ ] Gameplay
+  - [ ] Combat
+  - [ ] Items
+      - [ ] Inventory
+- [ ] NPC Interactions
+  - [ ] Dialogue
+  - [ ] Dialogue choices/branching dialogue
+  - [ ] Quests
+- [ ] UI
+  - [ ] HUD
+  - [ ] Dialogue boxes
+  - [ ] Design
