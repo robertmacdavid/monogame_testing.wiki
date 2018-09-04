@@ -1,9 +1,9 @@
 # Todo
 - [ ] Camera
-  - [ ] Deadzone
-  - [ ] Level bounds
+  - [x] Deadzone
+  - [x] Level bounds
   - [ ] Cinematic camera stuff
-    - [ ] Follow sprite
+    - [x] Follow sprite
     - [ ] Pan
 - [ ] Levels
   - [ ] Tile maps
