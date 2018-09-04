@@ -1,4 +1,3 @@
-# Todo
 - [ ] Camera
   - [x] Deadzone
   - [x] Level bounds
